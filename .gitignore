@@ -1,0 +1,31 @@
+# CMake and compiler output
+/build/
+/cmake-build-*/
+/03-prototype-system/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.obj
+*.su
+
+# LaTeX intermediate files (keep source and final PDFs)
+*.aux
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.xdv
+
+# Editor, OS, and user-specific files
+.DS_Store
+*.swp
+*.swo
+*.uvguix.*
+.idea/
+
+# Keil generated output directories
+**/Listings/
+**/Objects/
